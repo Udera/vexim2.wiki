@@ -1,11 +1,13 @@
 Welcome to the vexim2 wiki!
 
 # Requirements
+Dependencies: php5, webserver, ...
 
 # Installation
+Packages, exim4, php, spamassassin, ...
 
 # Configuration
 
 # Options
 ## Spam
-* learning-scripts for spamassassin
+* [learn-script](https://github.com/Udera/vexim2/wiki/Training-of-Spam-Filter) for spamassassin
